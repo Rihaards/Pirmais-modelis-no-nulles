@@ -1,1 +1,3 @@
-Seit aprakstisu avotu 
+Avots - https://www.kaggle.com/datasets/ziya07/emopiano-dataset-for-emotion-recognition-in-piano
+Lejupielādes datums - 14.12.2026
+Licnece - CC0: Public Domain
