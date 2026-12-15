@@ -1,3 +1,3 @@
-Avots - https://www.kaggle.com/datasets/ziya07/emopiano-dataset-for-emotion-recognition-in-piano
-Lejupielādes datums - 14.12.2026
-Licnece - CC0: Public Domain
+Avots - https://www.kaggle.com/datasets/ehtishamsadiq/uncleaned-laptop-price-dataset
+Lejupielādes datums - 16.12.2026
+Licnece - Unknown
