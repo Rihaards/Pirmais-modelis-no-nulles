@@ -5,7 +5,8 @@ from sklearn.model_selection import train_test_split
 from sklearn.tree import DecisionTreeClassifier
 
 MAPE = Path(__file__).parent
-IEVADE = Path(r"C:\Users\mrbek\Documents\Pirmais modelis no nulles\tirs.csv")
+#IEVADE = Path(r"C:\Users\mrbek\Documents\Pirmais modelis no nulles\tirs.csv")
+IEVADE = MAPE / "tirs.csv"
 
 # Nolasa jau iztīrītos datus, ko izveidoja 01_tirisana.py.
 df = pd.read_csv(IEVADE)
